@@ -1,0 +1,1992 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: KingComposer Seosight\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-02-10 13:32+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.5.0; wp-5.6.1\n"
+"X-Domain: kingcomposer-seosight"
+
+#: shortcodes/crum_portfolio_grid.php:151 shortcodes/crum_post_slider.php:93
+msgid " No posts found"
+msgstr ""
+
+#: kingcomposer-seosight.php:83 kingcomposer-seosight.php:95
+#, php-format
+msgid ""
+"<b>KingComposer Seosight</b> is enabled but not effective. It requires %s in "
+"order to work."
+msgstr ""
+
+#: modules/crum_accordion.php:23
+msgid "Accordion"
+msgstr ""
+
+#: modules/crum_accordion.php:27
+msgid "Accordion Settings"
+msgstr ""
+
+#: modules/crum_accordion.php:35 modules/crum_accordion.php:135
+msgid "Accordion Tab"
+msgstr ""
+
+#: modules/crum_accordion.php:137
+msgid "Accordion Tab Settings"
+msgstr ""
+
+#: modules/crum_icon.php:50
+msgid "Add a link for icon."
+msgstr ""
+
+#: modules/crum_button.php:99
+msgid "Add class name for a tag."
+msgstr ""
+
+#: modules/crum_title.php:69
+msgid "Add class name for title tag only"
+msgstr ""
+
+#: modules/crum_title.php:73
+msgid "Add inline link?"
+msgstr ""
+
+#: modules/crum_title.php:79
+msgid "Add Link"
+msgstr ""
+
+#: modules/crum_promo_block.php:59 modules/crum_call_to_action.php:66
+msgid "Add link to button."
+msgstr ""
+
+#: modules/crum_contacts.php:49
+msgid "Add link to title text."
+msgstr ""
+
+#: modules/crum_title.php:81
+msgid "Add link with title text"
+msgstr ""
+
+#: modules/crum_maps.php:139
+msgid "Add marker image"
+msgstr ""
+
+#: modules/crum_chartjs.php:61
+msgid "Add new data"
+msgstr ""
+
+#: modules/crum_share.php:42
+msgid "Add new icon"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:47
+msgid "Add new item"
+msgstr ""
+
+#: modules/crum_progress_bars.php:35
+msgid "Add new progress bar"
+msgstr ""
+
+#: modules/crum_clients_slider.php:97 modules/crum_testimonial_slider.php:116
+msgid "Add new slider item"
+msgstr ""
+
+#: modules/crum_woocommerce.php:272
+msgid "Add to cart"
+msgstr ""
+
+#: modules/crum_woocommerce.php:295
+msgid "Add to cart URL"
+msgstr ""
+
+#: modules/crum_button.php:42 modules/crum_icon.php:56
+msgid ""
+"Add your relative URL. Each URL contains link, anchor text and target "
+"attributes."
+msgstr ""
+
+#: modules/crum_pie_chart.php:75
+msgid "Additional link after description"
+msgstr ""
+
+#: modules/crum_promo_block.php:69
+msgid "Additional link attributes"
+msgstr ""
+
+#: modules/crum_title.php:75
+msgid "Additional text with link on one line with title text"
+msgstr ""
+
+#: modules/crum_contacts.php:24
+msgid "Address block"
+msgstr ""
+
+#: modules/crum_single_image.php:99
+msgid "Align"
+msgstr ""
+
+#: modules/crum_accordion.php:154
+msgid "Allow accordion tab opened"
+msgstr ""
+
+#: modules/crum_single_image.php:86
+msgid "Alt"
+msgstr ""
+
+#: modules/crum_pricing_table.php:188
+msgid "Always zoomed"
+msgstr ""
+
+#: modules/crum_svg.php:41
+msgid "Animation of svg line strokes"
+msgstr ""
+
+#: kingcomposer-seosight.php:154
+msgid "Animations will be hidden in frontend editor for better performance."
+msgstr ""
+
+#: modules/crum_maps.php:59
+msgid "API KEY for google maps service"
+msgstr ""
+
+#: modules/crum_ul_style.php:42
+msgid "Arrow"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:71 modules/crum_post_slider.php:155
+msgid "ASC"
+msgstr ""
+
+#: modules/crum_woocommerce.php:65
+msgid "Ascending"
+msgstr ""
+
+#: modules/crum_pricing_table.php:110
+msgid "Attributes"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:55 modules/crum_post_slider.php:139
+#: modules/crum_woocommerce.php:55
+msgid "Author"
+msgstr ""
+
+#: modules/crum_post_slider.php:55
+msgid "Author name and avatar block"
+msgstr ""
+
+#: modules/crum_video.php:138
+msgid "Auto Play"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:56 modules/crum_post_slider.php:99
+#: modules/crum_clients_slider.php:65 modules/crum_testimonial_slider.php:83
+msgid "Automatic auto scroll slides"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:54 modules/crum_post_slider.php:97
+#: modules/crum_clients_slider.php:63 modules/crum_testimonial_slider.php:81
+msgid "Autoslide"
+msgstr ""
+
+#: modules/crum_team.php:34
+msgid "Avatar Image"
+msgstr ""
+
+#: modules/crum_pricing_table.php:181
+msgid "Background Color"
+msgstr ""
+
+#: modules/crum_video.php:104
+msgid "Background size"
+msgstr ""
+
+#: modules/crum_dropcaps.php:39
+msgid "Base dropcap style"
+msgstr ""
+
+#: modules/crum_woocommerce.php:446
+msgid "Best Selling Products"
+msgstr ""
+
+#: modules/crum_contacts.php:25
+msgid "Block used on contacts page for contacts."
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:27 modules/crum_post_slider.php:27
+msgid "Blog Posts"
+msgstr ""
+
+#: modules/crum_post_slider.php:86
+msgid "Bottom"
+msgstr ""
+
+#: modules/crum_shifted_image.php:171 modules/crum_team.php:185
+#: modules/crum_ul_style.php:108 modules/crum_single_image.php:204
+msgid "Box"
+msgstr ""
+
+#: modules/crum_counter.php:188 modules/crum_title.php:220
+msgid "Box Style"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:235 modules/crum_testimonial.php:201
+#: modules/crum_info_box.php:301 modules/crum_testimonial_slider.php:271
+#: modules/crum_promo_block.php:258 modules/crum_contacts.php:72
+msgid "Box style"
+msgstr ""
+
+#: modules/crum_button.php:24 modules/crum_pricing_table.php:306
+msgid "Button"
+msgstr ""
+
+#: modules/crum_button.php:97
+msgid "Button extra class"
+msgstr ""
+
+#: modules/crum_button.php:103
+msgid "Button ID attribute"
+msgstr ""
+
+#: modules/crum_info_box.php:147 modules/crum_button.php:127
+#: modules/crum_promo_block.php:99 modules/crum_call_to_action.php:86
+msgid "Button size"
+msgstr ""
+
+#: modules/crum_promo_block.php:57 modules/crum_call_to_action.php:64
+msgid "Button URL (Link)"
+msgstr ""
+
+#: modules/crum_info_box.php:163 modules/crum_button.php:139
+#: modules/crum_promo_block.php:115 modules/crum_call_to_action.php:102
+msgid "Button with border and transparent background"
+msgstr ""
+
+#: modules/crum_button.php:145
+msgid "Buttons shadow effect on hover"
+msgstr ""
+
+#: modules/crum_call_to_action.php:23
+msgid "Call To Action"
+msgstr ""
+
+#: modules/crum_single_image.php:92
+msgid "Caption"
+msgstr ""
+
+#: modules/crum_woocommerce.php:107
+msgid "Cart"
+msgstr ""
+
+#: modules/crum_woocommerce.php:402
+msgid "Categories"
+msgstr ""
+
+#: modules/crum_woocommerce.php:366
+msgid "Category"
+msgstr ""
+
+#: modules/crum_title.php:107 modules/crum_button.php:84
+#: modules/crum_single_image.php:103
+msgid "Centered"
+msgstr ""
+
+#: modules/crum_chartjs.php:24
+msgid "Chart JS module"
+msgstr ""
+
+#: modules/crum_chartjs.php:59
+msgid "Chart options"
+msgstr ""
+
+#: modules/crum_chartjs.php:39
+msgid "Chart type"
+msgstr ""
+
+#: modules/crum_ul_style.php:41
+msgid "Check"
+msgstr ""
+
+#: modules/crum_woocommerce.php:114
+msgid "Checkout"
+msgstr ""
+
+#: modules/crum_counter.php:51 modules/crum_pie_chart.php:54
+#: modules/crum_icon.php:35 modules/crum_pricing_table.php:93
+#: modules/crum_team.php:85 modules/crum_ul_style.php:53
+msgid "Choose an icon to display"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:66
+msgid ""
+"Choose date to display on slider in format (day/month/year). Ex: 16/12/1985"
+msgstr ""
+
+#: modules/crum_video.php:50
+msgid "Choose source of video"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:46 modules/crum_post_slider.php:130
+msgid "Choose supported content type such as post, custom post type, etc."
+msgstr ""
+
+#: modules/crum_pie_chart.php:95
+msgid "Circle Color finish"
+msgstr ""
+
+#: modules/crum_pie_chart.php:88
+msgid "Circle Color start"
+msgstr ""
+
+#: modules/crum_share.php:34
+msgid "Class"
+msgstr ""
+
+#: modules/crum_clients_slider.php:101
+msgid "Client logo"
+msgstr ""
+
+#: modules/crum_clients_slider.php:23 modules/crum_clients_slider.php:24
+msgid "Clients Slider"
+msgstr ""
+
+#: modules/crum_accordion.php:24
+msgid "Collapsible content panels"
+msgstr ""
+
+#: modules/crum_info_box.php:135 modules/crum_button.php:117
+#: modules/crum_chartjs.php:84 modules/crum_promo_block.php:87
+#: modules/crum_call_to_action.php:74
+msgid "Color"
+msgstr ""
+
+#: modules/crum_pie_chart.php:90 modules/crum_pie_chart.php:97
+msgid "Color of the circle bar gradient"
+msgstr ""
+
+#: modules/crum_promo_block.php:24
+msgid "Colored Block with image and text"
+msgstr ""
+
+#: modules/crum_woocommerce.php:157 modules/crum_woocommerce.php:193
+#: modules/crum_woocommerce.php:240 modules/crum_woocommerce.php:345
+#: modules/crum_woocommerce.php:395 modules/crum_woocommerce.php:424
+#: modules/crum_woocommerce.php:460 modules/crum_woocommerce.php:482
+#: modules/crum_woocommerce.php:518
+msgid "Columns"
+msgstr ""
+
+#: modules/crum_woocommerce.php:59
+msgid "Comment count"
+msgstr ""
+
+#: modules/crum_counter.php:26 modules/crum_title.php:27
+#: modules/crum_dropcaps.php:26 modules/crum_accordion.php:25
+#: modules/crum_vertical_slider.php:26 modules/crum_svg.php:26
+#: modules/crum_testimonial.php:26 modules/crum_clients_slider.php:26
+#: modules/crum_pie_chart.php:26 modules/crum_info_box.php:25
+#: modules/crum_info_box.php:284 modules/crum_shifted_image.php:25
+#: modules/crum_timeline_slider.php:25 modules/crum_button.php:26
+#: modules/crum_icon.php:27 modules/crum_pricing_table.php:26
+#: modules/crum_pricing_table.php:54 modules/crum_team.php:26
+#: modules/crum_ul_style.php:26 modules/crum_testimonial_slider.php:26
+#: modules/crum_chartjs.php:26 modules/crum_promo_block.php:27
+#: modules/crum_call_to_action.php:26 modules/crum_contacts.php:29
+#: modules/crum_progress_bars.php:26
+msgid "Content"
+msgstr ""
+
+#: modules/crum_title.php:103 modules/crum_shifted_image.php:53
+msgid "Content align"
+msgstr ""
+
+#: modules/crum_button.php:93
+msgid "Content of on click attribute for element."
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:43 modules/crum_post_slider.php:128
+msgid "Content Type"
+msgstr ""
+
+#: modules/crum_counter.php:24
+msgid "Counter Box"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:41
+msgid "Coverflow"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:87 modules/crum_button.php:149
+#: modules/crum_progress_bars.php:74
+msgid "css"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:40
+msgid "Cube"
+msgstr ""
+
+#: modules/crum_pricing_table.php:124
+msgid "Currency"
+msgstr ""
+
+#: modules/crum_ul_style.php:43
+msgid "Custom"
+msgstr ""
+
+#: modules/crum_testimonial.php:93 modules/crum_post_slider.php:120
+#: modules/crum_clients_slider.php:86 modules/crum_info_box.php:171
+#: modules/crum_pricing_table.php:173 modules/crum_team.php:91
+#: modules/crum_testimonial_slider.php:104 modules/crum_promo_block.php:123
+#: modules/crum_contacts.php:60
+msgid "Custom class"
+msgstr ""
+
+#: modules/crum_pie_chart.php:82 modules/crum_timeline_slider.php:81
+#: modules/crum_chartjs.php:94
+msgid "Custom class for wrapper of the shortcode widget."
+msgstr ""
+
+#: modules/crum_clients_slider.php:106 modules/crum_team.php:65
+#: modules/crum_single_image.php:122
+msgid "Custom Link"
+msgstr ""
+
+#: modules/crum_maps.php:129
+msgid "Custom map marker"
+msgstr ""
+
+#: modules/crum_chartjs.php:86
+msgid "Customized color."
+msgstr ""
+
+#: modules/crum_progress_bars.php:60
+msgid "Customized progress bar color."
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:59 modules/crum_post_slider.php:143
+#: modules/crum_woocommerce.php:53 modules/crum_timeline_slider.php:64
+msgid "Date"
+msgstr ""
+
+#: modules/crum_title.php:209
+msgid "Decoration"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:61 modules/crum_post_slider.php:104
+#: modules/crum_clients_slider.php:70 modules/crum_testimonial_slider.php:88
+msgid "Delay between scroll"
+msgstr ""
+
+#: modules/crum_counter.php:181
+msgid "Delimiter"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:72 modules/crum_post_slider.php:156
+msgid "DESC"
+msgstr ""
+
+#: modules/crum_woocommerce.php:64
+msgid "Descending"
+msgstr ""
+
+#: modules/crum_testimonial.php:62 modules/crum_pie_chart.php:67
+#: modules/crum_info_box.php:74 modules/crum_testimonial_slider.php:134
+#: modules/crum_promo_block.php:52 modules/crum_call_to_action.php:53
+msgid "Description"
+msgstr ""
+
+#: modules/crum_woocommerce.php:174 modules/crum_woocommerce.php:210
+#: modules/crum_woocommerce.php:257 modules/crum_woocommerce.php:362
+#: modules/crum_woocommerce.php:391 modules/crum_woocommerce.php:441
+#: modules/crum_woocommerce.php:499 modules/crum_woocommerce.php:535
+#, php-format
+msgid "Designates the ascending or descending order. More at %s."
+msgstr ""
+
+#: modules/crum_maps.php:119
+msgid "Disable zoom on scroll"
+msgstr ""
+
+#: modules/crum_pie_chart.php:47
+msgid "Display an icon instead the number"
+msgstr ""
+
+#: modules/crum_svg.php:24
+msgid "Display animated svg image"
+msgstr ""
+
+#: modules/crum_pricing_table.php:146
+msgid "Display Button"
+msgstr ""
+
+#: modules/crum_call_to_action.php:59
+msgid "Display button in form."
+msgstr ""
+
+#: modules/crum_call_to_action.php:28
+msgid "Display call to action styles."
+msgstr ""
+
+#: modules/crum_clients_slider.php:28
+msgid "Display Clients logos in a slider."
+msgstr ""
+
+#: modules/crum_dropcaps.php:28
+msgid "Display dropcaps styles."
+msgstr ""
+
+#: modules/crum_info_box.php:27
+msgid "Display feature boxes styles."
+msgstr ""
+
+#: modules/crum_counter.php:44
+msgid "Display Icon"
+msgstr ""
+
+#: modules/crum_counter.php:45
+msgid "Display icon in box counter"
+msgstr ""
+
+#: modules/crum_info_box.php:109
+msgid "Display Link"
+msgstr ""
+
+#: modules/crum_info_box.php:125
+msgid "Display Link as button"
+msgstr ""
+
+#: modules/crum_promo_block.php:82
+msgid "Display link as button."
+msgstr ""
+
+#: modules/crum_woocommerce.php:375
+msgid "Display product categories loop"
+msgstr ""
+
+#: modules/crum_woocommerce.php:180
+msgid "Display products set as \"featured\""
+msgstr ""
+
+#: modules/crum_icon.php:25
+msgid "Display single icon"
+msgstr ""
+
+#: modules/crum_testimonial_slider.php:28
+msgid "Display testimonials in slider."
+msgstr ""
+
+#: modules/crum_testimonial.php:28
+msgid "Display testimonials styles."
+msgstr ""
+
+#: modules/crum_woocommerce.php:108
+msgid "Displays the cart contents"
+msgstr ""
+
+#: modules/crum_woocommerce.php:117
+msgid "Displays the checkout"
+msgstr ""
+
+#: modules/crum_post_slider.php:82
+msgid "Dots position"
+msgstr ""
+
+#: shortcodes/crum_video.php:72
+msgid "Download"
+msgstr ""
+
+#: modules/crum_pie_chart.php:35
+msgid "Drag slider to select the percentage number displayed."
+msgstr ""
+
+#: modules/crum_button.php:143
+msgid "Drop shadow"
+msgstr ""
+
+#: shortcodes/crum_dropcaps.php:21
+msgid "Dropcap: Text not found"
+msgstr ""
+
+#: modules/crum_dropcaps.php:23
+msgid "Dropcaps"
+msgstr ""
+
+#: modules/crum_progress_bars.php:79
+msgid "Element background"
+msgstr ""
+
+#: modules/crum_triple_image.php:58 modules/crum_single_image.php:145
+msgid "Element style"
+msgstr ""
+
+#: shortcodes/crum_accordion_tab.php:47
+msgid "Empty section. Edit page to add content here."
+msgstr ""
+
+#: modules/crum_vertical_slider.php:49
+msgid "Enable continuous loop mode"
+msgstr ""
+
+#: kingcomposer-seosight.php:166
+msgid "Enable particle background effect?"
+msgstr ""
+
+#: modules/crum_svg.php:38
+msgid "Enable stroke animation"
+msgstr ""
+
+#: modules/crum_single_image.php:61
+msgid "Enter external link."
+msgstr ""
+
+#: modules/crum_testimonial.php:95 modules/crum_post_slider.php:122
+#: modules/crum_clients_slider.php:88 modules/crum_info_box.php:173
+#: modules/crum_pricing_table.php:175 modules/crum_team.php:93
+#: modules/crum_testimonial_slider.php:106 modules/crum_promo_block.php:125
+#: modules/crum_contacts.php:62
+msgid "Enter extra custom class"
+msgstr ""
+
+#: modules/crum_contacts.php:56
+msgid "Enter subtitle for block"
+msgstr ""
+
+#: modules/crum_chartjs.php:74
+msgid "Enter targeted value"
+msgstr ""
+
+#: modules/crum_progress_bars.php:48
+msgid "Enter targeted value of the bar (From 1 to 100)."
+msgstr ""
+
+#: modules/crum_chartjs.php:67 modules/crum_progress_bars.php:41
+msgid "Enter text used as title of the bar."
+msgstr ""
+
+#: modules/crum_share.php:59
+msgid "Enter text used as title of the icon."
+msgstr ""
+
+#: modules/crum_timeline_slider.php:53
+msgid "Enter text used as title of the item."
+msgstr ""
+
+#: modules/crum_single_image.php:88
+msgid "Enter the image alt property."
+msgstr ""
+
+#: modules/crum_single_image.php:94
+msgid "Enter the image caption text."
+msgstr ""
+
+#: modules/crum_single_image.php:82
+msgid "Enter the image size in pixels. Example: 200x100 (Width x Height)."
+msgstr ""
+
+#: modules/crum_shifted_image.php:42
+msgid "Enter title (Note: It is located above the content)."
+msgstr ""
+
+#: modules/crum_icon.php:44
+msgid "Enter title (Note: It is located after icon)."
+msgstr ""
+
+#: modules/crum_contacts.php:43
+msgid "Enter title for block"
+msgstr ""
+
+#: modules/crum_promo_block.php:47
+msgid "Enter title for block."
+msgstr ""
+
+#: modules/crum_call_to_action.php:48
+msgid "Enter title for form."
+msgstr ""
+
+#: modules/crum_maps.php:44
+msgid "Extended options section for show javascript google map."
+msgstr ""
+
+#: modules/crum_single_image.php:38
+msgid "External link"
+msgstr ""
+
+#: modules/crum_accordion.php:127
+msgid "Extra Class"
+msgstr ""
+
+#: modules/crum_counter.php:88 modules/crum_title.php:118
+#: modules/crum_dropcaps.php:50 modules/crum_vertical_slider.php:77
+#: modules/crum_portfolio_grid.php:101 modules/crum_triple_image.php:46
+#: modules/crum_maps.php:154 modules/crum_video.php:143
+#: modules/crum_shifted_image.php:63 modules/crum_icon.php:64
+#: modules/crum_pricing_table.php:44 modules/crum_ul_style.php:61
+#: modules/crum_call_to_action.php:110 modules/crum_progress_bars.php:66
+#: modules/crum_single_image.php:133
+msgid "Extra class"
+msgstr ""
+
+#: modules/crum_svg.php:45
+msgid "Extra class name"
+msgstr ""
+
+#: modules/crum_share.php:35
+msgid "Extra CSS class"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:39
+msgid "Fade"
+msgstr ""
+
+#: modules/crum_info_box.php:22
+msgid "Feature Box"
+msgstr ""
+
+#: modules/crum_single_image.php:39
+msgid "Featured Image"
+msgstr ""
+
+#: modules/crum_woocommerce.php:179
+msgid "Featured products"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:42
+msgid "Flip"
+msgstr ""
+
+#: modules/crum_team.php:44
+msgid "Full Size"
+msgstr ""
+
+#: modules/crum_maps.php:50
+#, php-format
+msgid ""
+"Go to <a href=\"%s\" target=_blank>Google Maps</a> and search your Location. "
+"Click on menu near search text => Share or embed map => Embed map. Next copy "
+"iframe to this field"
+msgstr ""
+
+#: modules/crum_maps.php:60
+#, php-format
+msgid "Go to <a href=\"%s\">Instruction to create API key</a>"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:24
+msgid "Grid with portfolio designed items"
+msgstr ""
+
+#: modules/crum_chartjs.php:55
+msgid "Hide chart legend labels"
+msgstr ""
+
+#: modules/crum_chartjs.php:53
+msgid "Hide Labels ?"
+msgstr ""
+
+#: modules/crum_button.php:79
+msgid "Horizontal align"
+msgstr ""
+
+#: modules/crum_button.php:219
+msgid "Hover"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://crumina.net/"
+msgstr ""
+
+#: modules/crum_maps.php:109
+msgid "Hybrid"
+msgstr ""
+
+#: shortcodes/crum_info_box.php:26 modules/crum_counter.php:144
+#: modules/crum_pie_chart.php:128 modules/crum_info_box.php:82
+#: modules/crum_button.php:54 modules/crum_button.php:207
+#: modules/crum_icon.php:76 modules/crum_pricing_table.php:77
+#: modules/crum_pricing_table.php:208 modules/crum_ul_style.php:96
+msgid "Icon"
+msgstr ""
+
+#: modules/crum_share.php:70
+msgid "Icon BG Color"
+msgstr ""
+
+#: modules/crum_share.php:64
+msgid "Icon Color"
+msgstr ""
+
+#: modules/crum_button.php:65
+msgid "Icon position"
+msgstr ""
+
+#: modules/crum_ul_style.php:46
+msgid "Icon will display before each list item"
+msgstr ""
+
+#: modules/crum_share.php:39
+msgid "Icons"
+msgstr ""
+
+#: modules/crum_woocommerce.php:54
+msgid "ID"
+msgstr ""
+
+#: modules/crum_counter.php:90 modules/crum_title.php:120
+#: modules/crum_dropcaps.php:52 modules/crum_vertical_slider.php:79
+#: modules/crum_portfolio_grid.php:103 modules/crum_triple_image.php:48
+#: modules/crum_maps.php:156 modules/crum_svg.php:47 modules/crum_video.php:145
+#: modules/crum_shifted_image.php:65 modules/crum_button.php:111
+#: modules/crum_icon.php:66 modules/crum_pricing_table.php:46
+#: modules/crum_ul_style.php:63 modules/crum_call_to_action.php:112
+#: modules/crum_progress_bars.php:68 modules/crum_single_image.php:135
+msgid ""
+"If you wish to style a particular content element differently, please add a "
+"class name to this field and refer to it in your custom CSS file."
+msgstr ""
+
+#: modules/crum_accordion.php:129
+msgid ""
+"If you wish to style particular content element differently, please add a "
+"class name to this field and refer to it in your custom CSS file."
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:197 modules/crum_info_box.php:83
+#: modules/crum_info_box.php:247 modules/crum_shifted_image.php:129
+#: modules/crum_pricing_table.php:76 modules/crum_pricing_table.php:82
+#: modules/crum_team.php:103 modules/crum_promo_block.php:32
+#: modules/crum_promo_block.php:220 modules/crum_contacts.php:34
+msgid "Image"
+msgstr ""
+
+#: modules/crum_testimonial.php:219 modules/crum_testimonial_slider.php:281
+#: modules/crum_contacts.php:161
+msgid "Image box"
+msgstr ""
+
+#: modules/crum_promo_block.php:37
+msgid "Image on hover"
+msgstr ""
+
+#: modules/crum_shifted_image.php:56
+msgid "Image on Left"
+msgstr ""
+
+#: modules/crum_shifted_image.php:57
+msgid "Image on Right"
+msgstr ""
+
+#: modules/crum_team.php:39
+msgid "Image Size"
+msgstr ""
+
+#: modules/crum_single_image.php:34
+msgid "Image Source"
+msgstr ""
+
+#: modules/crum_button.php:82
+msgid "Inline"
+msgstr ""
+
+#: modules/crum_woocommerce.php:224 modules/crum_woocommerce.php:263
+#: modules/crum_woocommerce.php:281 modules/crum_woocommerce.php:304
+#: modules/crum_woocommerce.php:322
+msgid "Input product title to see suggestions"
+msgstr ""
+
+#: modules/crum_pricing_table.php:111
+msgid ""
+"Insert tag &lt;strong&gt; when you want highlight text.<br> Example: &lt;"
+"strong&gt;<strong>24/7</strong>&lt;/strong&gt; Support"
+msgstr ""
+
+#: modules/crum_video.php:60
+msgid "Insert Video URL to embed this video"
+msgstr ""
+
+#: modules/crum_post_slider.php:63 modules/crum_clients_slider.php:33
+#: modules/crum_testimonial_slider.php:47
+msgid "Items per page"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:89
+msgid "Items per row"
+msgstr ""
+
+#. Name of the plugin
+msgid "KingComposer Seosight"
+msgstr ""
+
+#: modules/crum_counter.php:74 modules/crum_button.php:32
+#: modules/crum_pricing_table.php:103 modules/crum_chartjs.php:65
+#: modules/crum_progress_bars.php:39 modules/crum_progress_bars.php:86
+msgid "Label"
+msgstr ""
+
+#: modules/crum_info_box.php:151 modules/crum_button.php:131
+#: modules/crum_team.php:47 modules/crum_promo_block.php:103
+#: modules/crum_call_to_action.php:90
+msgid "Large"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:60 modules/crum_post_slider.php:144
+msgid "Last modified date"
+msgstr ""
+
+#: modules/crum_title.php:106 modules/crum_button.php:68
+#: modules/crum_button.php:83 modules/crum_single_image.php:102
+msgid "Left"
+msgstr ""
+
+#: modules/crum_triple_image.php:36
+msgid "Left Image"
+msgstr ""
+
+#: modules/crum_woocommerce.php:122
+msgid "Lets a user see the status of an order"
+msgstr ""
+
+#: modules/crum_pie_chart.php:72 modules/crum_button.php:40
+#: modules/crum_icon.php:54 modules/crum_pricing_table.php:162
+#: modules/crum_single_image.php:55
+msgid "Link"
+msgstr ""
+
+#: modules/crum_promo_block.php:67
+msgid "Link attributes"
+msgstr ""
+
+#: modules/crum_info_box.php:115
+msgid "Link Button"
+msgstr ""
+
+#: modules/crum_single_image.php:114
+msgid "Link to large image"
+msgstr ""
+
+#: modules/crum_video.php:70
+msgid "Link to mp4 video"
+msgstr ""
+
+#: modules/crum_video.php:92
+msgid "Link to ogg video"
+msgstr ""
+
+#: modules/crum_team.php:77
+msgid "Link to profile"
+msgstr ""
+
+#: modules/crum_video.php:81
+msgid "Link to webm video"
+msgstr ""
+
+#: modules/crum_team.php:73
+msgid "Links for your social networks profiles"
+msgstr ""
+
+#: modules/crum_woocommerce.php:411 modules/crum_woocommerce.php:469
+msgid "List all products on sale"
+msgstr ""
+
+#: modules/crum_woocommerce.php:447
+msgid "List best selling products on sale"
+msgstr ""
+
+#: modules/crum_ul_style.php:38
+msgid "List icon"
+msgstr ""
+
+#: modules/crum_share.php:27
+msgid "List of icon with link for current page share."
+msgstr ""
+
+#: modules/crum_woocommerce.php:405
+msgid "List of product categories"
+msgstr ""
+
+#: modules/crum_woocommerce.php:505
+msgid "List related products"
+msgstr ""
+
+#: modules/crum_woocommerce.php:144
+msgid "Lists recent products"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:47
+msgid "Loop slides"
+msgstr ""
+
+#: modules/crum_triple_image.php:31
+msgid "Main Image"
+msgstr ""
+
+#: modules/crum_svg.php:58 modules/crum_clients_slider.php:121
+msgid "Main params"
+msgstr ""
+
+#: modules/crum_maps.php:48
+msgid "Map Embed Code"
+msgstr ""
+
+#: modules/crum_maps.php:149
+msgid "Map Height (px)"
+msgstr ""
+
+#: modules/crum_maps.php:104
+msgid "Map Type"
+msgstr ""
+
+#: modules/crum_maps.php:77
+msgid "Map zoom"
+msgstr ""
+
+#: modules/crum_maps.php:27
+msgid "Maps module"
+msgstr ""
+
+#: modules/crum_maps.php:138
+msgid "Marker Image"
+msgstr ""
+
+#: modules/crum_single_image.php:37
+msgid "Media library"
+msgstr ""
+
+#: modules/crum_triple_image.php:26 modules/crum_maps.php:30
+#: modules/crum_video.php:25 modules/crum_single_image.php:26
+msgid "Medias"
+msgstr ""
+
+#: modules/crum_info_box.php:150 modules/crum_button.php:130
+#: modules/crum_team.php:46 modules/crum_promo_block.php:102
+#: modules/crum_call_to_action.php:89
+msgid "Medium"
+msgstr ""
+
+#: modules/crum_team.php:29
+msgid "Member photo with social links"
+msgstr ""
+
+#: modules/crum_woocommerce.php:60
+msgid "Menu order"
+msgstr ""
+
+#: modules/crum_woocommerce.php:57
+msgid "Modified"
+msgstr ""
+
+#: modules/crum_button.php:109
+msgid "Module additional class"
+msgstr ""
+
+#: modules/crum_progress_bars.php:60
+msgid "More options you will find in Styling tab."
+msgstr ""
+
+#: modules/crum_woocommerce.php:128
+msgid "My Account"
+msgstr ""
+
+#: modules/crum_testimonial.php:49 modules/crum_team.php:53
+#: modules/crum_testimonial_slider.php:121
+msgid "Name"
+msgstr ""
+
+#: modules/crum_accordion.php:147
+msgid "New Accordion Tab"
+msgstr ""
+
+#: shortcodes/crum_timeline_slider.php:49
+msgid "Next"
+msgstr ""
+
+#: modules/crum_pricing_table.php:75
+msgid "No Icon"
+msgstr ""
+
+#: modules/crum_single_image.php:113
+msgid "None"
+msgstr ""
+
+#: modules/crum_counter.php:122
+msgid "Number"
+msgstr ""
+
+#: modules/crum_pricing_table.php:33
+msgid "Number of columns"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:62 modules/crum_post_slider.php:146
+msgid "Number of comments"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:77 modules/crum_post_slider.php:161
+msgid "Number of items displayed"
+msgstr ""
+
+#: modules/crum_button.php:91
+msgid "On Click"
+msgstr ""
+
+#: modules/crum_single_image.php:110
+msgid "On click event"
+msgstr ""
+
+#: modules/crum_button.php:105
+msgid "Only latin charters must be used"
+msgstr ""
+
+#: modules/crum_single_image.php:116
+msgid "Open Custom Link"
+msgstr ""
+
+#: modules/crum_single_image.php:115
+msgid "Open Image In Lightbox"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:44 modules/crum_progress_bars.php:32
+msgid "Options"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:67 modules/crum_post_slider.php:151
+msgid "Order"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:50 modules/crum_post_slider.php:134
+#: modules/crum_woocommerce.php:164 modules/crum_woocommerce.php:200
+#: modules/crum_woocommerce.php:247 modules/crum_woocommerce.php:352
+#: modules/crum_woocommerce.php:381 modules/crum_woocommerce.php:431
+#: modules/crum_woocommerce.php:489 modules/crum_woocommerce.php:525
+msgid "Order by"
+msgstr ""
+
+#: modules/crum_woocommerce.php:135
+msgid "Order count"
+msgstr ""
+
+#: modules/crum_woocommerce.php:121
+msgid "Order Tracking Form"
+msgstr ""
+
+#: modules/crum_info_box.php:161 modules/crum_button.php:137
+#: modules/crum_promo_block.php:113 modules/crum_call_to_action.php:100
+msgid "Outlined button"
+msgstr ""
+
+#: modules/crum_post_slider.php:77 modules/crum_clients_slider.php:54
+#: modules/crum_testimonial_slider.php:76
+msgid "Pagination dots"
+msgstr ""
+
+#: modules/crum_pricing_table.php:140
+msgid "Per"
+msgstr ""
+
+#: modules/crum_woocommerce.php:150 modules/crum_woocommerce.php:186
+#: modules/crum_woocommerce.php:338 modules/crum_woocommerce.php:417
+#: modules/crum_woocommerce.php:453 modules/crum_woocommerce.php:475
+#: modules/crum_woocommerce.php:511
+msgid "Per page"
+msgstr ""
+
+#: modules/crum_pie_chart.php:33
+msgid "Percent number"
+msgstr ""
+
+#: modules/crum_testimonial.php:66 modules/crum_testimonial_slider.php:138
+msgid "Photo of author"
+msgstr ""
+
+#: modules/crum_info_box.php:78
+msgid "Picture type"
+msgstr ""
+
+#: modules/crum_pie_chart.php:24
+msgid "Pie Chart"
+msgstr ""
+
+#: modules/crum_video.php:43
+msgid "Placeholder Image"
+msgstr ""
+
+#: modules/crum_post_slider.php:84
+msgid "Placement of slide pagination dots"
+msgstr ""
+
+#: shortcodes/crum_timeline_slider.php:107
+msgid "Please create any timeline points"
+msgstr ""
+
+#: shortcodes/crum_cf7.php:49
+msgid "Please create new and select contact form 7."
+msgstr ""
+
+#: shortcodes/fw_form.php:79 shortcodes/fw_form.php:84
+msgid "Please create new and select contact form."
+msgstr ""
+
+#: modules/crum_video.php:44
+msgid "Please select placeholder image"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:23
+msgid "Portfolio Grid"
+msgstr ""
+
+#: modules/crum_testimonial.php:55 modules/crum_testimonial_slider.php:127
+msgid "Position"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:40
+msgid "Position of timeline slider"
+msgstr ""
+
+#: modules/crum_post_slider.php:23
+msgid "Post / Portfolio Carousel"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:54 modules/crum_post_slider.php:138
+msgid "Post ID"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:57 modules/crum_post_slider.php:141
+msgid "Post name (post slug)"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:58 modules/crum_post_slider.php:142
+msgid "Post type (available since Version 4.0)"
+msgstr ""
+
+#: shortcodes/crum_timeline_slider.php:47
+msgid "Prev"
+msgstr ""
+
+#: modules/crum_maps.php:120
+msgid "Prevent the map from zooming when scrolling until clicking on the map"
+msgstr ""
+
+#: modules/crum_clients_slider.php:48 modules/crum_testimonial_slider.php:66
+msgid "Previous/ Next Slider buttons"
+msgstr ""
+
+#: modules/crum_pricing_table.php:118 modules/crum_pricing_table.php:284
+msgid "Price"
+msgstr ""
+
+#: modules/crum_pricing_table.php:130
+msgid "Price Format"
+msgstr ""
+
+#: modules/crum_pricing_table.php:131
+msgid ""
+"Price format default <strong>$99</strong>.<br> When turn on price format "
+"<strong>99$</strong>"
+msgstr ""
+
+#: modules/crum_pricing_table.php:51
+msgid "Pricing Box"
+msgstr ""
+
+#: modules/crum_pricing_table.php:52
+msgid "Pricing Settings"
+msgstr ""
+
+#: modules/crum_pricing_table.php:23
+msgid "Pricing table"
+msgstr ""
+
+#: modules/crum_pricing_table.php:24
+msgid "Pricing table Wrapper"
+msgstr ""
+
+#: kingcomposer-seosight.php:161
+msgid ""
+"Primary color option for inner text. Can be changed in any inner module."
+msgstr ""
+
+#: modules/crum_pricing_table.php:183
+msgid "Primary elements color"
+msgstr ""
+
+#: modules/crum_woocommerce.php:215 modules/crum_woocommerce.php:222
+#: modules/crum_woocommerce.php:279 modules/crum_woocommerce.php:302
+#: modules/crum_woocommerce.php:320
+msgid "Product"
+msgstr ""
+
+#: modules/crum_woocommerce.php:374
+msgid "Product categories"
+msgstr ""
+
+#: modules/crum_woocommerce.php:331
+msgid "Product category"
+msgstr ""
+
+#: modules/crum_woocommerce.php:369
+msgid "Product category list"
+msgstr ""
+
+#: modules/crum_woocommerce.php:313
+msgid "Product page"
+msgstr ""
+
+#: modules/crum_woocommerce.php:233 modules/crum_woocommerce.php:261
+msgid "Products"
+msgstr ""
+
+#: modules/crum_progress_bars.php:24
+msgid "Progress Bar"
+msgstr ""
+
+#: modules/crum_progress_bars.php:58
+msgid "Progressbar Color"
+msgstr ""
+
+#: modules/crum_promo_block.php:23
+msgid "Promo Block"
+msgstr ""
+
+#: modules/crum_woocommerce.php:58
+msgid "Random"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:61 modules/crum_post_slider.php:145
+msgid "Random order"
+msgstr ""
+
+#: shortcodes/crum_info_box.php:43 shortcodes/crum_call_to_action.php:42
+msgid "Read More"
+msgstr ""
+
+#: shortcodes/crum_title.php:32
+msgid "Read more"
+msgstr ""
+
+#: modules/crum_woocommerce.php:143
+msgid "Recent products"
+msgstr ""
+
+#: modules/crum_woocommerce.php:504
+msgid "Related Products"
+msgstr ""
+
+#: modules/crum_share.php:41
+msgid ""
+"Repeat this fields with each item created, Each item corresponding an icon "
+"element."
+msgstr ""
+
+#: modules/crum_progress_bars.php:34
+msgid ""
+"Repeat this fields with each item created, Each item corresponding "
+"progressbar element."
+msgstr ""
+
+#: modules/crum_clients_slider.php:96 modules/crum_testimonial_slider.php:115
+msgid ""
+"Repeat this fields with each item created, Each item corresponding slider "
+"element."
+msgstr ""
+
+#: modules/crum_timeline_slider.php:46
+msgid ""
+"Repeat this fields with each item created, Each item corresponding timeline "
+"element."
+msgstr ""
+
+#: modules/crum_maps.php:130
+msgid "Replace default map marker with custom image"
+msgstr ""
+
+#: modules/crum_title.php:108 modules/crum_button.php:69
+#: modules/crum_button.php:85 modules/crum_single_image.php:104
+msgid "Right"
+msgstr ""
+
+#: modules/crum_triple_image.php:41
+msgid "Right Image"
+msgstr ""
+
+#: modules/crum_maps.php:106
+msgid "Roadmap"
+msgstr ""
+
+#: modules/crum_dropcaps.php:43
+msgid "Rounded"
+msgstr ""
+
+#: kingcomposer-seosight.php:145
+msgid "Row animation effect on scroll"
+msgstr ""
+
+#: modules/crum_woocommerce.php:410
+msgid "Sale products"
+msgstr ""
+
+#: modules/crum_video.php:106
+msgid "Same as parent column"
+msgstr ""
+
+#: modules/crum_video.php:107
+msgid "Same as placeholder image"
+msgstr ""
+
+#: modules/crum_maps.php:108
+msgid "Satellite"
+msgstr ""
+
+#: modules/crum_video.php:38
+msgid "Select format of displayed video"
+msgstr ""
+
+#: modules/crum_counter.php:39 modules/crum_pricing_table.php:68
+msgid "Select format of module"
+msgstr ""
+
+#: modules/crum_woocommerce.php:167 modules/crum_woocommerce.php:203
+#: modules/crum_woocommerce.php:250 modules/crum_woocommerce.php:355
+#: modules/crum_woocommerce.php:384 modules/crum_woocommerce.php:434
+#: modules/crum_woocommerce.php:492 modules/crum_woocommerce.php:528
+#, php-format
+msgid "Select how to sort retrieved products. More at %s."
+msgstr ""
+
+#: modules/crum_counter.php:49 modules/crum_pie_chart.php:51
+#: modules/crum_info_box.php:98 modules/crum_icon.php:33
+#: modules/crum_pricing_table.php:91 modules/crum_team.php:82
+#: modules/crum_ul_style.php:50
+msgid "Select Icon"
+msgstr ""
+
+#: modules/crum_info_box.php:100
+msgid "Select icon display in box"
+msgstr ""
+
+#: modules/crum_button.php:56
+msgid "Select icon for button"
+msgstr ""
+
+#: modules/crum_single_image.php:41
+msgid "Select image source."
+msgstr ""
+
+#: modules/crum_counter.php:32 modules/crum_pricing_table.php:60
+msgid "Select layout"
+msgstr ""
+
+#: modules/crum_maps.php:94
+msgid "Select map style"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:32 modules/crum_testimonial.php:33
+#: modules/crum_post_slider.php:32 modules/crum_info_box.php:32
+#: modules/crum_testimonial_slider.php:33 modules/crum_call_to_action.php:33
+msgid "Select Template"
+msgstr ""
+
+#: modules/crum_single_image.php:118
+msgid "Select the click event when users click on the image."
+msgstr ""
+
+#: modules/crum_video.php:53
+msgid "Self hosted"
+msgstr ""
+
+#. Description of the plugin
+msgid "Seosight addons for Kingcomposer"
+msgstr ""
+
+#: modules/crum_team.php:42
+msgid ""
+"Set the image size: \"full\", \"thumbnail\", \"medium\", \"large\" or other "
+"size "
+msgstr ""
+
+#: modules/crum_single_image.php:71
+msgid ""
+"Set the image size: \"thumbnail\", \"medium\", \"large\", \"full\" or "
+"\"400x200\""
+msgstr ""
+
+#: modules/crum_video.php:128
+msgid "Set the width of the video. the height will be prorated = width*1.77"
+msgstr ""
+
+#: modules/crum_share.php:23 modules/crum_share.php:24
+msgid "Share Page buttons"
+msgstr ""
+
+#: modules/crum_share.php:46
+msgid "Share service provider"
+msgstr ""
+
+#: modules/crum_shifted_image.php:24
+msgid "Shifted image"
+msgstr ""
+
+#: modules/crum_woocommerce.php:234
+msgid "Show a multiple products"
+msgstr ""
+
+#: modules/crum_woocommerce.php:216
+msgid "Show a single product"
+msgstr ""
+
+#: modules/crum_clients_slider.php:45 modules/crum_testimonial_slider.php:63
+msgid "Show Arrows"
+msgstr ""
+
+#: modules/crum_accordion.php:152
+msgid "Show as open?"
+msgstr ""
+
+#: modules/crum_post_slider.php:53
+msgid "Show author?"
+msgstr ""
+
+#: modules/crum_promo_block.php:80 modules/crum_call_to_action.php:57
+msgid "Show Button"
+msgstr ""
+
+#: modules/crum_post_slider.php:43
+msgid "Show date"
+msgstr ""
+
+#: modules/crum_post_slider.php:75 modules/crum_clients_slider.php:52
+#: modules/crum_testimonial_slider.php:74
+msgid "Show Dots"
+msgstr ""
+
+#: modules/crum_maps.php:28
+msgid "Show google maps with embed"
+msgstr ""
+
+#: modules/crum_pricing_table.php:72
+msgid "Show Icon In Header"
+msgstr ""
+
+#: modules/crum_button.php:47
+msgid "Show Icon?"
+msgstr ""
+
+#: modules/crum_maps.php:42
+msgid "Show JS Google Map"
+msgstr ""
+
+#: modules/crum_woocommerce.php:273
+msgid "Show multiple products by ID or SKU"
+msgstr ""
+
+#: modules/crum_woocommerce.php:332
+msgid "Show multiple products in a category"
+msgstr ""
+
+#: modules/crum_woocommerce.php:314
+msgid "Show single product by ID or SKU"
+msgstr ""
+
+#: modules/crum_post_slider.php:45
+msgid "Show the post publish date."
+msgstr ""
+
+#: modules/crum_woocommerce.php:296
+msgid "Show URL on the add to cart button"
+msgstr ""
+
+#: modules/crum_woocommerce.php:129
+msgid "Shows the \"my account\" section"
+msgstr ""
+
+#: modules/crum_dropcaps.php:44
+msgid "Simple"
+msgstr ""
+
+#: modules/crum_single_image.php:23 modules/crum_single_image.php:24
+msgid "Single image"
+msgstr ""
+
+#: modules/crum_single_image.php:65 modules/crum_single_image.php:76
+msgid "Size"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:38
+msgid "Slide"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:34
+msgid "Slide effect"
+msgstr ""
+
+#: modules/crum_clients_slider.php:94 modules/crum_testimonial_slider.php:113
+msgid "Slider items"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:29
+msgid "Slider with blocks scrolled vertically"
+msgstr ""
+
+#: modules/crum_post_slider.php:24
+msgid "Slider with posts / portfolio items"
+msgstr ""
+
+#: modules/crum_info_box.php:149 modules/crum_button.php:129
+#: modules/crum_promo_block.php:101 modules/crum_call_to_action.php:88
+msgid "Small"
+msgstr ""
+
+#: modules/crum_team.php:71
+msgid "Social networks"
+msgstr ""
+
+#: modules/crum_woocommerce.php:171 modules/crum_woocommerce.php:207
+#: modules/crum_woocommerce.php:254 modules/crum_woocommerce.php:359
+#: modules/crum_woocommerce.php:388 modules/crum_woocommerce.php:438
+#: modules/crum_woocommerce.php:496 modules/crum_woocommerce.php:532
+msgid "Sort order"
+msgstr ""
+
+#: modules/crum_video.php:49
+msgid "Source"
+msgstr ""
+
+#: modules/crum_video.php:72 modules/crum_video.php:83
+#: modules/crum_video.php:94
+msgid "Source of uploaded video"
+msgstr ""
+
+#: modules/crum_dropcaps.php:42
+msgid "Square"
+msgstr ""
+
+#: modules/crum_video.php:118
+msgid "Stretch the video to fit the content width."
+msgstr ""
+
+#: modules/crum_ul_style.php:23 modules/crum_ul_style.php:24
+msgid "Styled UL list"
+msgstr ""
+
+#: modules/crum_testimonial.php:137 modules/crum_testimonial_slider.php:207
+#: modules/crum_call_to_action.php:154
+msgid "Sub Title"
+msgstr ""
+
+#: modules/crum_contacts.php:53
+msgid "Subitle"
+msgstr ""
+
+#: modules/crum_title.php:95 modules/crum_title.php:167
+#: modules/crum_team.php:59 modules/crum_contacts.php:119
+msgid "Subtitle"
+msgstr ""
+
+#: modules/crum_title.php:67
+msgid "Tag class"
+msgstr ""
+
+#: modules/crum_counter.php:60
+msgid "Targeted number"
+msgstr ""
+
+#: modules/crum_team.php:23 modules/crum_team.php:24
+msgid "Team member"
+msgstr ""
+
+#: modules/crum_maps.php:107
+msgid "Terrain"
+msgstr ""
+
+#: modules/crum_testimonial.php:23
+msgid "Testimonial"
+msgstr ""
+
+#: modules/crum_testimonial.php:24
+msgid "Testimonial Settings"
+msgstr ""
+
+#: modules/crum_testimonial_slider.php:24
+msgid "Testimonial Slider"
+msgstr ""
+
+#: modules/crum_testimonial_slider.php:23
+msgid "Testimonials Slider"
+msgstr ""
+
+#: kingcomposer-seosight.php:224 modules/crum_counter.php:100
+#: modules/crum_portfolio_grid.php:155 modules/crum_testimonial.php:169
+#: modules/crum_pie_chart.php:168 modules/crum_info_box.php:215
+#: modules/crum_shifted_image.php:47 modules/crum_shifted_image.php:107
+#: modules/crum_timeline_slider.php:59 modules/crum_timeline_slider.php:124
+#: modules/crum_pricing_table.php:262 modules/crum_team.php:163
+#: modules/crum_ul_style.php:33 modules/crum_ul_style.php:73
+#: modules/crum_testimonial_slider.php:239 modules/crum_chartjs.php:98
+#: modules/crum_promo_block.php:178
+msgid "Text"
+msgstr ""
+
+#: modules/crum_pricing_table.php:152
+msgid "Text Button"
+msgstr ""
+
+#: kingcomposer-seosight.php:159
+msgid "Text color"
+msgstr ""
+
+#: modules/crum_contacts.php:47
+msgid "Text Link"
+msgstr ""
+
+#: modules/crum_dropcaps.php:34
+msgid "Text Paragraph"
+msgstr ""
+
+#: modules/crum_single_image.php:167
+msgid "Text style"
+msgstr ""
+
+#: modules/crum_woocommerce.php:153 modules/crum_woocommerce.php:189
+#: modules/crum_woocommerce.php:341 modules/crum_woocommerce.php:420
+#: modules/crum_woocommerce.php:456 modules/crum_woocommerce.php:478
+#: modules/crum_woocommerce.php:514
+msgid ""
+"The \"per_page\" shortcode determines how many products to show on the page"
+msgstr ""
+
+#: modules/crum_share.php:72
+msgid ""
+"The background color for this icon. You can set background color for all "
+"icon from Styling tab."
+msgstr ""
+
+#: modules/crum_share.php:66
+msgid ""
+"The color for this icon. You can set color for all icon from Styling tab."
+msgstr ""
+
+#: modules/crum_woocommerce.php:160 modules/crum_woocommerce.php:196
+#: modules/crum_woocommerce.php:243 modules/crum_woocommerce.php:348
+#: modules/crum_woocommerce.php:398 modules/crum_woocommerce.php:427
+#: modules/crum_woocommerce.php:463 modules/crum_woocommerce.php:485
+#: modules/crum_woocommerce.php:521
+msgid ""
+"The columns attribute controls how many columns wide the products should be "
+"before wrapping."
+msgstr ""
+
+#: modules/crum_title.php:104 modules/crum_shifted_image.php:54
+#: modules/crum_button.php:80 modules/crum_single_image.php:100
+msgid "The horizontal alignment of elements"
+msgstr ""
+
+#: modules/crum_portfolio_grid.php:79 modules/crum_post_slider.php:163
+msgid "The number of items you want to show."
+msgstr ""
+
+#: modules/crum_counter.php:62
+msgid "The targeted number to count up to (From zero)."
+msgstr ""
+
+#: modules/crum_counter.php:76
+msgid "The text description of the counter."
+msgstr ""
+
+#: modules/crum_single_image.php:129
+msgid ""
+"The URL which image assigned to. You can select page/post or other post type"
+msgstr ""
+
+#: modules/crum_video.php:139
+msgid "The video automatically plays when site loaded."
+msgstr ""
+
+#: modules/crum_button.php:33
+msgid "This is the text that appears on your button"
+msgstr ""
+
+#: modules/crum_team.php:45
+msgid "Thumbnail"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:33
+msgid "Timeline position"
+msgstr ""
+
+#: modules/crum_timeline_slider.php:23
+msgid "Timeline Slider"
+msgstr ""
+
+#: modules/crum_title.php:23 modules/crum_title.php:39
+#: modules/crum_title.php:130 modules/crum_accordion.php:146
+#: modules/crum_portfolio_grid.php:56 modules/crum_portfolio_grid.php:113
+#: modules/crum_testimonial.php:105 modules/crum_post_slider.php:140
+#: modules/crum_woocommerce.php:56 modules/crum_pie_chart.php:62
+#: modules/crum_pie_chart.php:145 modules/crum_info_box.php:49
+#: modules/crum_info_box.php:183 modules/crum_shifted_image.php:39
+#: modules/crum_shifted_image.php:75 modules/crum_timeline_slider.php:51
+#: modules/crum_timeline_slider.php:92 modules/crum_icon.php:41
+#: modules/crum_icon.php:116 modules/crum_pricing_table.php:225
+#: modules/crum_team.php:140 modules/crum_testimonial_slider.php:175
+#: modules/crum_promo_block.php:43 modules/crum_promo_block.php:136
+#: modules/crum_call_to_action.php:44 modules/crum_call_to_action.php:122
+#: modules/crum_contacts.php:39 modules/crum_contacts.php:76
+msgid "Title"
+msgstr ""
+
+#: modules/crum_title.php:24
+msgid "Title and subtitle text for module description"
+msgstr ""
+
+#: modules/crum_title.php:89
+msgid "Title Decoration"
+msgstr ""
+
+#: modules/crum_title.php:50 modules/crum_info_box.php:55
+msgid "Title Tag"
+msgstr ""
+
+#: modules/crum_counter.php:83
+msgid "Title underline"
+msgstr ""
+
+#: modules/crum_call_to_action.php:24
+msgid "Title, subtitle and button link"
+msgstr ""
+
+#: modules/crum_post_slider.php:87
+msgid "Top"
+msgstr ""
+
+#: modules/crum_woocommerce.php:468
+msgid "Top Rated Products"
+msgstr ""
+
+#: modules/crum_triple_image.php:23
+msgid "Triple images"
+msgstr ""
+
+#: modules/crum_triple_image.php:24
+msgid "Triple images presentation"
+msgstr ""
+
+#: modules/crum_maps.php:68
+msgid "Type Address"
+msgstr ""
+
+#: modules/crum_video.php:31
+msgid "Type of player"
+msgstr ""
+
+#: modules/crum_counter.php:70
+msgid "Type unit near counter numbers ( % , + , etc. )"
+msgstr ""
+
+#: modules/crum_counter.php:84
+msgid "Underline Title Text"
+msgstr ""
+
+#: modules/crum_counter.php:69
+msgid "Units"
+msgstr ""
+
+#: modules/crum_svg.php:32 modules/crum_info_box.php:89
+#: modules/crum_shifted_image.php:32 modules/crum_timeline_slider.php:71
+#: modules/crum_single_image.php:45
+msgid "Upload Image"
+msgstr ""
+
+#: modules/crum_pie_chart.php:45
+msgid "Use Icon ?"
+msgstr ""
+
+#: modules/crum_promo_block.php:39
+msgid "Use only if you want to show different image on block hover"
+msgstr ""
+
+#: modules/crum_title.php:33
+msgid "Use Post Title?"
+msgstr ""
+
+#: modules/crum_title.php:35
+msgid ""
+"Use the title of current post/page as content element instead of text input "
+"value."
+msgstr ""
+
+#: modules/crum_pie_chart.php:106 modules/crum_chartjs.php:72
+#: modules/crum_progress_bars.php:46 modules/crum_progress_bars.php:113
+msgid "Value"
+msgstr ""
+
+#: modules/crum_vertical_slider.php:23 modules/crum_vertical_slider.php:24
+msgid "Vertical slider"
+msgstr ""
+
+#: modules/crum_video.php:117
+msgid "Video Fullwidth"
+msgstr ""
+
+#: modules/crum_video.php:58
+msgid "Video Link"
+msgstr ""
+
+#: modules/crum_video.php:23
+msgid "Video Player"
+msgstr ""
+
+#: modules/crum_video.php:126
+msgid "Video Width"
+msgstr ""
+
+#: modules/crum_title.php:91
+msgid "Visual decoration lines below title text"
+msgstr ""
+
+#: modules/crum_pricing_table.php:29
+msgid "Visually merge elements into one section"
+msgstr ""
+
+#: modules/crum_woocommerce.php:110 modules/crum_woocommerce.php:116
+#: modules/crum_woocommerce.php:124 modules/crum_woocommerce.php:131
+#: modules/crum_woocommerce.php:146 modules/crum_woocommerce.php:182
+#: modules/crum_woocommerce.php:218 modules/crum_woocommerce.php:236
+#: modules/crum_woocommerce.php:275 modules/crum_woocommerce.php:298
+#: modules/crum_woocommerce.php:316 modules/crum_woocommerce.php:334
+#: modules/crum_woocommerce.php:377 modules/crum_woocommerce.php:413
+#: modules/crum_woocommerce.php:449 modules/crum_woocommerce.php:471
+#: modules/crum_woocommerce.php:507
+msgid "WooCommerce"
+msgstr ""
+
+#: modules/crum_maps.php:89
+msgid "Work for one address only!"
+msgstr ""
+
+#: modules/crum_pie_chart.php:80 modules/crum_timeline_slider.php:79
+#: modules/crum_chartjs.php:92
+msgid "Wrapper class name"
+msgstr ""
+
+#: modules/crum_woocommerce.php:290
+msgid "Wrapper inline style"
+msgstr ""
+
+#: modules/crum_woocommerce.php:138
+msgid ""
+"You can specify the number or order to show, it's set by default to 15 (use -"
+"1 to display all orders.)"
+msgstr ""
+
+#: modules/crum_video.php:52
+msgid "Youtube / Vimeo"
+msgstr ""
+
+#: modules/crum_pricing_table.php:194
+msgid "Zoom on hover"
+msgstr ""

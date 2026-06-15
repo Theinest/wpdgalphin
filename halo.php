@@ -1,0 +1,3 @@
+<?php
+echo "INI DI HOSTINGERRRRRW"
+?>

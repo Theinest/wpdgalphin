@@ -1,0 +1,4 @@
+2025-07-06T10:22:48+00:00 INFO Start Sending Email Using PHP Mail
+2025-07-06T10:22:48+00:00 ERROR [Error in Email Sending] : admin@digtive.co.id Error: Could not instantiate mail function.
+2025-07-06T10:22:48+00:00 ERROR Error in Email Sending
+2025-07-06T10:22:48+00:00 ERROR Could not instantiate mail function.

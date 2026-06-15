@@ -1,0 +1,135 @@
+[19/Aug/2019:04:13:54] (ℹ️): WordPress Instance Info:
+[19/Aug/2019:04:13:54] (ℹ️): Home URL : https://www.digtive.co.id
+[19/Aug/2019:04:13:54] (ℹ️): Site URL : https://www.digtive.co.id
+[19/Aug/2019:04:13:54] (ℹ️): WordPress Version : 5.2.2
+[19/Aug/2019:04:13:54] (ℹ️): Onboarding Version : 1.6.3
+[19/Aug/2019:04:13:54] (ℹ️): Multisite : No
+[19/Aug/2019:04:13:54] (ℹ️): Server Info : Apache
+[19/Aug/2019:04:13:54] (ℹ️): PHP Version : 7.1.30
+[19/Aug/2019:04:13:54] (ℹ️): HTTPS : Yes
+[19/Aug/2019:04:13:54] (ℹ️): PHP Max Execution Time : 0
+[19/Aug/2019:04:13:54] (ℹ️): PHP Max Input Vars : 3000
+[19/Aug/2019:04:13:54] (ℹ️): Max Upload Size : 134217728
+[19/Aug/2019:04:13:54] (ℹ️): Plugins:
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] WP Hide &amp; Security Enhancer : v1.5.8 (Nsp Code)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Autoptimize : v2.5.1 (Frank Goossens (futtta))
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Duplicate Page : v3.6 (mndpsingh287)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Duplicate Post : v3.2.3 (Enrico Battocchi)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Google Tag Manager for Wordpress : v1.10 (Thomas Geiger)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Elementor : v2.6.8 (Elementor.com)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Email Subscribers &amp; Newsletters : v4.1.8 (Icegram)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] GA Google Analytics : v20190501 (Jeff Starr)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Hide My WP Ghost Lite : v3.3.02 (WPPlugins - WordPress Security Plugins)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] KC Pro! : v1.9.4 (King-Theme)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] KingComposer : v2.8.2 (King-Theme)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Master Slider : v3.5.3 (averta)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Master Slider Pro : v3.2.7 (averta)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Ninja Forms : v3.4.16 (The WP Ninjas)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] SG Optimizer : v5.2.0 (SiteGround)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Orbit Fox Companion : v2.8.7 (Themeisle)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Unyson : v2.12.5 (ThemeFuse)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] W3 Total Cache : v0.9.7.5 (Frederick Townes)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] Wordfence Security : v7.3.6 (Wordfence)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] WordPress Importer : v0.6.4 (wordpressdotorg)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] WordPress Starter : v1.0.4 (SiteGround)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] wpDataTables : v2.5.2 (TMS-Plugins)
+[19/Aug/2019:04:13:54] (ℹ️): [PLUGIN] WPForms Lite : v1.5.3.1 (WPForms)
+[19/Aug/2019:04:13:54] (🔵): Installing elementor.
+[19/Aug/2019:04:13:54] (🔵): Activating elementor.
+[19/Aug/2019:04:13:54] (🔵): Installing themeisle-companion.
+[19/Aug/2019:04:13:54] (🔵): Activating themeisle-companion.
+[19/Aug/2019:04:13:54] (✅): Installed and activated plugins.
+[19/Aug/2019:04:13:54] (✅): Import started.
+[19/Aug/2019:04:13:54] (✅): Parsing XML file.
+[19/Aug/2019:04:13:54] (🔵): Starting parsing file:/home/onlinet1/angon_web/digtive.co.id/wp-content/themes/neve/onboarding/neve-charity/export.xml
+[19/Aug/2019:04:13:54] (🔵): Using Themeisle_OB_WXR_Parser_SimpleXML...
+[19/Aug/2019:04:13:54] (✅): Parsed XML
+[19/Aug/2019:04:13:54] (🔵): Processing categories...
+[19/Aug/2019:04:13:54] (✅): Processed categories.
+[19/Aug/2019:04:13:54] (🔵): Processing tags...
+[19/Aug/2019:04:13:54] (✅): No tags to process.
+[19/Aug/2019:04:13:54] (🔵): Processing terms...
+[19/Aug/2019:04:13:54] (✅): Processed terms.
+[19/Aug/2019:04:13:54] (🔵): Processing posts...
+[19/Aug/2019:04:13:54] (🔵): Inserting custom_css: neve .
+[19/Aug/2019:04:13:54] (✅): Done inserting custom_css: neve .
+[19/Aug/2019:04:13:54] (🔵): Inserting post: Life living in a poverty camp .
+[19/Aug/2019:04:13:54] (✅): Done inserting post: Life living in a poverty camp .
+[19/Aug/2019:04:13:54] (🔵): Inserting post: Providing water in dry areas .
+[19/Aug/2019:04:13:54] (✅): Done inserting post: Providing water in dry areas .
+[19/Aug/2019:04:13:54] (🔵): Inserting page: Blog .
+[19/Aug/2019:04:13:54] (✅): Done inserting page: Blog .
+[19/Aug/2019:04:13:54] (🔵): Processing single menu item ' '...
+[19/Aug/2019:04:13:54] (✅): Processed single menu item.
+[19/Aug/2019:04:13:54] (🔵): Processing single menu item ' Join the Cause '...
+[19/Aug/2019:04:13:54] (✅): Processed single menu item.
+[19/Aug/2019:04:13:54] (🔵): Processing single menu item ' Latest Stories '...
+[19/Aug/2019:04:13:55] (✅): Processed single menu item.
+[19/Aug/2019:04:13:55] (🔵): Processing single menu item ' Who We Are '...
+[19/Aug/2019:04:13:55] (✅): Processed single menu item.
+[19/Aug/2019:04:13:55] (🔵): Inserting page: Homepage .
+[19/Aug/2019:04:13:55] (✅): Done inserting page: Homepage .
+[19/Aug/2019:04:13:55] (🔵): Filtering elementor meta...
+[19/Aug/2019:04:13:55] (✅): Filtered elementor meta.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/abigail-keenan-27292-unsplash.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/abigail-keenan-27292-unsplash.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/alexandr-podvalny-221893-unsplash.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/alexandr-podvalny-221893-unsplash.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/annie-spratt-135307-unsplash.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/annie-spratt-135307-unsplash.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/annie-spratt-427337-unsplash-1024x681.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/annie-spratt-427337-unsplash-1024x681.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/avel-chuklanov-686841-unsplash.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/avel-chuklanov-686841-unsplash.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/bill-wegener-391233-unsplash.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/bill-wegener-391233-unsplash.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/capturing-the-human-heart-227847-unsplash.jpg...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/capturing-the-human-heart-227847-unsplash.jpg...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/Neve_charity_demo_logo-1-1.png...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/Neve_charity_demo_logo-1-1.png...
+[19/Aug/2019:04:13:55] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:55] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:55] (✅): Attachment inserted
+[19/Aug/2019:04:13:55] (✅): Processed attachment.
+[19/Aug/2019:04:13:55] (🔵): Processing attachment: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/placeholder-image.png...
+[19/Aug/2019:04:13:55] (🔵): Fetching attachment from url: https://s20206.pcdn.co/neve-charity/wp-content/uploads/sites/178/2019/04/placeholder-image.png...
+[19/Aug/2019:04:13:56] (✅): Fetched remote attachment.
+[19/Aug/2019:04:13:56] (🔵): Inserting attachment...
+[19/Aug/2019:04:13:56] (✅): Attachment inserted
+[19/Aug/2019:04:13:56] (✅): Processed attachment.
+[19/Aug/2019:04:13:56] (🔵): Inserting post: You can live without money .
+[19/Aug/2019:04:13:56] (✅): Done inserting post: You can live without money .
+[19/Aug/2019:04:13:56] (✅): Processed posts.
+[19/Aug/2019:04:13:56] (🔵): Cleaning up import with id ...
+[19/Aug/2019:04:13:56] (🔵): Done cleanup. Flushing cache...
+[19/Aug/2019:04:13:56] (🔵): Flushed cache. Removing temporary data..
+[19/Aug/2019:04:13:56] (✅): Done importing
+[19/Aug/2019:04:13:56] (✅): Front page set up with id: 97.

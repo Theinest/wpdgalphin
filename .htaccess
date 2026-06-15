@@ -1,0 +1,94 @@
+# BEGIN LSCACHE
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteRule litespeed/debug/.*\.log$ - [F,L]
+RewriteRule \.litespeed_conf\.dat - [F,L]
+</IfModule>
+<IfModule LiteSpeed>
+CacheLookup on
+RewriteRule .* - [E=Cache-Control:no-autoflush]
+
+### marker ASYNC start ###
+RewriteCond %{REQUEST_URI} /wp-admin/admin-ajax\.php
+RewriteCond %{QUERY_STRING} action=async_litespeed
+RewriteRule .* - [E=noabort:1]
+### marker ASYNC end ###
+
+### marker DROPQS start ###
+CacheKeyModify -qs:fbclid
+CacheKeyModify -qs:gclid
+CacheKeyModify -qs:utm*
+CacheKeyModify -qs:_ga
+### marker DROPQS end ###
+
+</IfModule>
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+# END LSCACHE
+# BEGIN NON_LSCACHE
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+# END NON_LSCACHE
+# BEGIN HMWP_VULNERABILITY
+<IfModule mod_headers.c>
+Header set Strict-Transport-Security "max-age=15768000;includeSubdomains"
+Header set Content-Security-Policy "object-src 'none'"
+Header set X-XSS-Protection "1; mode=block"
+Header set X-Content-Type-Options "nosniff"
+</IfModule>
+# END HMWP_VULNERABILITY
+# BEGIN HMWP_RULES
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^([_0-9a-zA-Z-]+/)?dg-admin/(.*) /wp-admin/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?backbone/(.*) /wp-admin/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?gestapo$ /wp-login.php [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?gestapo/(.*) /wp-login.php$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?lostpass$ /wp-login.php?action=lostpassword [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?signup$ /wp-login.php?action=register [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/ed0d479c1e/(.*) /wp-content/plugins/auth0/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/434b8996f4/(.*) /wp-content/plugins/classic-editor/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/8516d2654f/(.*) /wp-content/plugins/contact-form-7/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/3e9ee27a62/(.*) /wp-content/plugins/disable-comments/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/8707efa35f/(.*) /wp-content/plugins/duplicate-page/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/60f3e7b35f/(.*) /wp-content/plugins/duplicate-post/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/e23d266be8/(.*) /wp-content/plugins/duracelltomi-google-tag-manager/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/488d0f78b8/(.*) /wp-content/plugins/email-subscribers/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/66d54d2ca3/(.*) /wp-content/plugins/ga-google-analytics/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/d0f4711431/(.*) /wp-content/plugins/hide-my-wp/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/aed76d9e25/(.*) /wp-content/plugins/kc_pro/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/1af424efac/(.*) /wp-content/plugins/kingcomposer/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/09625ff41a/(.*) /wp-content/plugins/master-slider/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/2e70306722/(.*) /wp-content/plugins/page-break/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/618be400f0/(.*) /wp-content/plugins/sg-cachepress/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/7310ccae98/(.*) /wp-content/plugins/unyson/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/5f535e89d2/(.*) /wp-content/plugins/wordfence/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/b52039dad2/(.*) /wp-content/plugins/wpdatatables/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/modules/(.*) /wp-content/plugins/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/assets/bebe839d3e/(.*) /wp-content/themes/nimmo-child/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/assets/5980ed192b/(.*) /wp-content/themes/nimmo/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/assets/7a18475c67/(.*) /wp-content/themes/seosight-child/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/assets/91d2a8fc24/(.*) /wp-content/themes/seosight/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/assets/(.*) /wp-content/themes/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?storage/(.*) /wp-content/uploads/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?core/(.*) /wp-content/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?lib/(.*) /wp-includes/$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?comments/(.*) /wp-comments-post.php$2 [QSA,NC,L]
+RewriteRule ^([_0-9a-zA-Z-]+/)?writer/(.*) /author/$2 [QSA,NC,L]
+</IfModule>
+# END HMWP_RULES
+# BEGIN WordPress
+# The directives (lines) between "BEGIN WordPress" and "END WordPress" are
+# dynamically generated, and should only be modified via WordPress filters.
+# Any changes to the directives between these markers will be overwritten.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress
